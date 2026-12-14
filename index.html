@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For my husband, Zaryn</title>
+  <meta name="description" content="A bouquet of seven flowers that remind me of my sunshine">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="night-sky" aria-hidden="true"></div>
+
+  <main class="sanctuary">
+    <header class="dedication-header">
+      <p class="handwritten-to">For my husband, Zaryn</p>
+      <h1 class="romantic-title">Flowers that remind me of you</h1>
+      <p class="starlight-epigraph">“More than there’s darkness between the stars”</p>
+    </header>
+
+    <section class="bouquet-centerpiece" aria-label="Your bouquet">
+      <figure class="bouquet-frame">
+        <div class="candle-halo" aria-hidden="true"></div>
+        <svg id="bouquet-svg"
+             class="bouquet-svg"
+             viewBox="68 96 544 624"
+             role="group"
+             aria-label="A bouquet of seven flowers for Zaryn">
+        </svg>
+      </figure>
+
+      <p id="flower-whisper" class="flower-whisper">
+        Touch any flower sunshine or mabye the tag aswell you might find something in there
+      </p>
+
+      <nav id="flower-tray" class="flower-tray" aria-label="Flowers in your bouquet"></nav>
+    </section>
+  </main>
+
+  <div id="dialogs-root"></div>
+
+  <script defer src="flowers.js"></script>
+  <script type="module">
+    if (!("commandForElement" in HTMLButtonElement.prototype)) {
+      import("https://esm.run/invokers-polyfill").catch(() => {});
+    }
+  </script>
+</body>
+</html>
